@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Hosting by nakamura</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="bg-overlay"></div>
+
+    <div class="main-wrapper">
+        <header>
+            <div class="brand">Nakamura<span class="accent">.</span>iO</div>
+            <div class="server-info">Surprise [10] | Arizona RP</div>
+        </header>
+
+        <main class="container">
+            <div class="upload-card">
+                <h1>Загрузка фото</h1>
+                <p class="subtitle">Приватный хостинг от <span class="author">Akeno Nakamura</span>. Фото будет доступно всегда и везде!</p>
+                
+                <div class="drop-zone" id="drop-zone">
+                    <div class="icon-cloud">☁</div>
+                    <span class="drop-zone__prompt">Бросай сюда или <span class="highlight">жмякай</span></span>
+                    <input type="file" name="image" id="file-input" accept="image/jpeg, image/png, image/webp, image/gif" hidden>
+                </div>
+
+                <div id="loading" class="hidden">
+                    <div class="spinner"></div>
+                    <p>Колдуем над пикселями...</p>
+                </div>
+
+                <div id="result" class="result-box hidden">
+                    <p>Твоя ссылка готова:</p>
+                    <div class="link-container">
+                        <input type="text" id="link-output" readonly>
+                        <button id="copy-btn">Копировать</button>
+                    </div>
+                </div>
+                
+                <div id="error-message" class="error hidden"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>by <span class="arumakan">nakamura</span> with love <span class="heart">❤</span></p>
+            <p class="bio">Daniil Baikov special for Arizona RP. IThub, Moscow</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
